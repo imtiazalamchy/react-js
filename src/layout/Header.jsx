@@ -3,7 +3,7 @@ import Flex from "../components/Flex"
 import Image from "../components/Image"
 import logo from "../assets/logo.png"
 import Button from "../components/Button"
-import { Link } from "react-router";
+import { Link, Links } from "react-router";
 
 const Header = () => {
   return (
@@ -11,7 +11,7 @@ const Header = () => {
         <Container>
             <Flex className={"justify-between"}>
                 <div>
-                    <Image imgSrc={logo}/>
+                    <Links to={"/"}><Image imgSrc={logo}/></Links>
                 </div>
                 <div>
                     <ul className="font-secondary font-normal text-[16px] text-[#94A3B8]">
