@@ -1,10 +1,20 @@
 import './App.css'
-import Header from './layout/Header';
+import RootLayout from './layout/RootLayout';
+import { Routes, Route } from 'react-router-dom';
+import Home from './pages/Home';
+import About from './pages/About';
+import Error from './pages/Error';
 
 function App() {
   return (
     <>
-      <Header/>
+      <Routes>
+        <Route path="/" element={<RootLayout />}>
+          <Route index element={<Home/>} />
+          <Route path="about" element={<About/>} />
+          <Route path="*" element={<Error />} />
+        </Route>
+      </Routes>
     </>
   )
 }
